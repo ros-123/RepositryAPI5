@@ -1,0 +1,6 @@
+@API5_HostAddress = http://localhost:5109
+
+GET {{API5_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
